@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: xrootd
-  version: "6.2.2"
+  version: "6.2.3"
 
 recipe:
   name: xrootd-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://github.com/xrootd/xrootd/archive/v${{ version }}.tar.gz
-  sha256: 18fd536d57e6fd370b8a911c514bdbf958fa7cb7d0ea0acde81aba1d101cc47a
+  sha256: f6ecace2bbf587485eff6e969a75f5d7fa2b7642f26ce9c1af0567762f048dc1
   patches:
     - patches/0001-Fix-cross-compilation-CMP0190.patch
 
